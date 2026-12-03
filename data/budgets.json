@@ -1,0 +1,14 @@
+{
+  "monthly_budget": 100000.0,
+  "category_budgets": {
+    "Food": 0.0,
+    "Transportation": 0.0,
+    "Education": 0.0,
+    "Shopping": 0.0,
+    "Entertainment": 0.0,
+    "Healthcare": 0.0,
+    "Rent": 0.0,
+    "Bills": 0.0,
+    "Other": 0.0
+  }
+}

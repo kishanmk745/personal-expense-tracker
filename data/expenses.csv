@@ -1,0 +1,62 @@
+transaction_id,date,description,category,amount,payment_method
+7.1026e+100,2026-12-03,lunch,Food,15000.0,Cash
+3c271689,2026-12-03,bus ticket,Transportation,150.0,UPI
+eedf9695,2026-12-03,Python books,Transportation,230.0,UPI
+09e8fbc3,2026-12-03,Python books,Transportation,700.0,Credit Card
+37bd3d25,2026-12-03,trip,Entertainment,767.0,UPI
+579dcad2,2026-12-03,Breakfast idli and filter coffee,Food,65.0,UPI
+1bcc38e2,2026-12-02,BMTC daily bus pass,Transportation,70.0,Cash
+eb4a116d,2026-12-02,Python data structures spiral notebook,Education,140.0,UPI
+2fa6324f,2026-12-01,Canteen thali lunch,Food,95.0,UPI
+c599e237,2026-11-30,Mobile prepaid recharge 28 days,Bills,299.0,UPI
+c5c4cafc,2026-11-29,PG monthly room rent,Rent,6500.0,Net Banking
+1068175e,2026-11-28,Auto rickshaw to tech fest venue,Transportation,120.0,UPI
+b01c9323,2026-11-27,Printout and spiral binding for lab record,Education,185.0,Cash
+1ca9503c,2026-11-26,Weekend masala dosa and juice,Food,130.0,UPI
+e75c1c9e,2026-11-25,Pharmacy paracetamol and vitamin C,Healthcare,160.0,UPI
+52454650,2026-11-24,Movie ticket evening show,Entertainment,280.0,Credit Card
+fd3ee42b,2026-11-23,USB-C braided charging cable,Shopping,349.0,Debit Card
+7cbb9ba5,2026-11-22,Metro smart card top-up,Transportation,250.0,UPI
+09f590a1,2026-11-21,Evening tea and samosa with teammates,Food,80.0,Cash
+41a235b6,2026-11-20,Cloud lab practice credits,Education,450.0,Debit Card
+e9c583c5,2026-11-19,Electricity share for PG room,Bills,420.0,UPI
+4c638e0b,2026-11-18,Laundry and ironing service,Other,180.0,Cash
+787a1bfc,2026-11-17,Dinner biryani parcel,Food,210.0,UPI
+0ef68e31,2026-11-16,Haircut and grooming,Other,150.0,Cash
+9d66566a,2026-11-15,Cotton hoodie casual wear,Shopping,899.0,Credit Card
+62bb800a,2026-11-03,PG monthly room rent,Rent,6500.0,Net Banking
+39dcc24b,2026-11-02,Broadband Wi-Fi monthly split,Bills,350.0,UPI
+c1bb4284,2026-11-01,Reference book for Operating Systems,Education,540.0,Debit Card
+c500f9c0,2026-10-31,South Indian meals lunch,Food,110.0,UPI
+d9edc9c6,2026-10-30,Bus ticket to city library,Transportation,55.0,Cash
+2e1602f7,2026-10-29,Badminton court hourly booking,Entertainment,240.0,UPI
+47037f3a,2026-10-28,Dental checkup consultation,Healthcare,400.0,Debit Card
+c7cfc204,2026-10-27,"Stationery pens, highlighters, sticky notes",Education,125.0,Cash
+efec73c1,2026-10-26,Pizza night with hostel friends,Food,460.0,Credit Card
+4d56c334,2026-10-25,Cab share to railway station,Transportation,190.0,UPI
+da3d9c73,2026-10-23,Running shoes for morning workout,Shopping,1499.0,Credit Card
+4eccf4dd,2026-10-22,Mobile prepaid recharge,Bills,299.0,UPI
+80364f78,2026-10-20,Fruit bowl and cold coffee,Food,115.0,UPI
+30aeb8f7,2026-10-18,Hackathon registration fee,Education,300.0,UPI
+04daed8f,2026-10-16,OTT student plan subscription,Entertainment,149.0,Debit Card
+e1091ab8,2026-10-14,Courier parcel charges,Other,95.0,Cash
+440bcc8d,2026-10-12,First-aid bandages and antiseptic,Healthcare,135.0,Cash
+853b3b34,2026-10-10,Metro card recharge,Transportation,300.0,UPI
+f2a55804,2026-10-08,Grocery snacks and oats,Food,320.0,Debit Card
+fe84d4f6,2026-10-04,PG monthly room rent,Rent,6500.0,Net Banking
+0d60ce56,2026-10-03,Electricity and water bill share,Bills,460.0,UPI
+c1e8860c,2026-10-02,Algorithm design workbook,Education,390.0,Debit Card
+09f7f861,2026-10-01,Cafeteria lunch combo,Food,105.0,UPI
+773e1650,2026-09-30,Auto fare to college campus,Transportation,85.0,Cash
+9468bb84,2026-09-28,Wireless optical mouse,Shopping,599.0,Credit Card
+c328f006,2026-09-26,Eye drop and pharmacist consultation,Healthcare,210.0,UPI
+5f239a46,2026-09-24,Weekend cricket turf split,Entertainment,320.0,UPI
+35cc3b2e,2026-09-22,Paneer roll and lime soda,Food,120.0,Cash
+60f799e9,2026-09-20,College ID card lanyard and holder,Other,60.0,Cash
+5607adbb,2026-09-18,Bus pass monthly renewal,Transportation,650.0,Debit Card
+258f5cda,2026-09-16,Internet broadband bill share,Bills,350.0,UPI
+9f4bfa57,2026-09-14,Photocopy of previous year question papers,Education,110.0,Cash
+6cbb671d,2026-09-12,Dinner dosa and filter coffee,Food,135.0,UPI
+41428c76,2026-09-10,Backpack rain cover,Shopping,275.0,UPI
+4715cc98,2026-09-09,Museum and planetarium entry ticket,Entertainment,180.0,Cash
+92f831b0,2026-12-03,books,Education,100000.0,Cash
